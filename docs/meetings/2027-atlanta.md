@@ -38,7 +38,18 @@ coordinators at *[add contact address]*.
 - Expert talks on modern machine-learning approaches for massive biomedical data, and on ML for host–bacteria interactions
 - Hands-on workshop — *Avoiding common pitfalls: hands-on ML in Python with real nutrition datasets*: stability and uncertainty versus sample size, repeating validation procedures, feature-selection stability, and the sensitivity of feature importance to the choice of metric
 
-### Day 3 — Network working day
+### Day 3 — Real-word data analysis
+
+- Hands-on group work using either own datasets or example datasets provided by the organisers
+- Guidance and support throughout the session
+- Short group presentations at the end of the day to share results, discuss challenges and exchange insights 
+
+### Day 4 - Advanced Artificial Intelligence & Knowledge Base
+
+- Expert talks on AI in nutrition science
+- Afternoon reserved for network members.
+
+### Day 5 — Network working day
 
 Reserved for network members.
 

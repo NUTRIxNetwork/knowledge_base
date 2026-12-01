@@ -1,46 +1,69 @@
 ---
 title: NUTRIx — Network for Computational Nutrition Science
 hide:
+  - navigation
   - toc
 ---
 
-<div class="nx-hero" markdown>
+<div class="nx-hero" markdown="1">
 
-![NUTRIx — Network for Computational Nutrition Science](assets/nutrix-logo.png#only-light){ .nx-hero__logo }
-![NUTRIx — Network for Computational Nutrition Science](assets/nutrix-logo-dark.png#only-dark){ .nx-hero__logo }
+<h1 class="nx-hero-title">
+  Computational methods for nutrition science, built in the open.
+</h1>
 
+NUTRIx brings together early-career researchers at the intersection of nutrition science,
+epidemiology and data science to exchange expertise and advance reproducible computational 
+research.
 
-# Computational methods for nutrition science, built in the open
+<div class="nx-hero__actions" markdown="1">
 
-NUTRIx is a network of early-career researchers working at the interface of
-nutrition, epidemiology, and data science. We meet, learn, and build a shared,
-openly licensed knowledge base of reproducible methods — so that good
-computational practice becomes part of everyday nutrition research.
-
-[Explore the knowledge base](getting-started/index.md){ .md-button .md-button--primary }
-[Come to a meeting](meetings/index.md){ .md-button }
-[Meet the network](about/members.md){ .md-button }
+[Explore the Knowledge Base](getting-started/index.md){ .md-button .md-button--primary }
+[Join a Meeting](meetings/index.md){ .md-button }
+[Meet the Network](about/members.md){ .md-button }
 
 </div>
 
-## Welcome
+</div>
 
-Nutrition science is being reshaped by digital tools and high-dimensional data —
-digitised dietary records, continuous glucose and activity monitoring, metabolic
-and inflammatory biomarkers, and multi-omics layers such as the microbiome and
-metabolome. Making sense of these data takes computational skills that are still
-rarely taught in nutrition programmes.
+<div class="nx-section-heading">
 
-NUTRIx exists to close that gap. Our members first met at a 2024 spring school on
-machine learning in nutrition and recognised a shared set of methodological
-challenges. This site is where we work through them in public.
+  <span class="nx-section-label">ABOUT THE NETWORK</span>
+  <h2>Why NUTRIx?</h2>
+
+</div>
+
+Nutrition science increasingly relies on complex, high-dimensional data, from 
+digital dietary assessments and wearable devices to metabolic biomarkers and 
+multi-omics technologies. Analysing these data requires computational expertise 
+and methodological approaches that are not yet routinely integrated into nutrition 
+science training.
+
+NUTRIx was initiated by early-career researchers who met at a 2024 spring school 
+on machine learning in nutrition and recognised shared methodological challenges. 
+The network provides a platform for scientific exchange, collaborative learning
+and the development of open, reproducible computational resources.
 
 !!! tip "This is a living resource"
     The knowledge base grows at each network meeting. Pages are added,
     revised, and improved over time — and contributions from the wider community
     are welcome.
 
-## What you'll find here
+
+<div class="nx-section-heading">
+
+  <span class="nx-section-label">EXPLORE THE KNOWLEDGE BASE</span>
+  <h2>What you'll find here</h2>
+
+</div>
+
+The NUTRIx Knowledge Base brings together practical tutorials, methodological 
+guidance and curated resources for computational nutrition research. 
+Developed collaboratively by network members, it aims to make computational methods 
+more accessible and promote transparent, reproducible research.
+
+<div class="nx-section-heading">
+    <h2>Our research areas</h2>
+</div>
 
 <div class="grid cards" markdown>
 
@@ -76,7 +99,11 @@ challenges. This site is where we work through them in public.
 
 </div>
 
-## Get involved
+<div class="nx-section-heading">
+
+  <span class="nx-section-label">GET INVOLVED</span>
+
+</div>
 
 <div class="grid cards" markdown>
 

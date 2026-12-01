@@ -17,11 +17,11 @@ copyright: >-
 theme:
   name: material
   language: en
-  logo: assets/nutrix-wordmark.png
-  favicon: assets/favicon.png
+  logo: assets/nutrix_logo_lemon_v2.png
+  favicon: assets/nutrix_icon_lemon_v2.svg
   font:
-    text: Atkinson Hyperlegible
-    code: Roboto Mono
+    text: Inter
+    code: IBM Plex Mono
   features:
     - navigation.sections
     - navigation.expand
@@ -31,6 +31,8 @@ theme:
     - navigation.instant
     - navigation.instant.progress
     - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
     - toc.follow
     - search.suggest
     - search.highlight
@@ -38,27 +40,30 @@ theme:
     - content.code.copy
     - content.action.edit
   palette:
-    - media: "(prefers-color-scheme)"
-      toggle:
-        icon: material/brightness-auto
-        name: Switch to light mode
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: custom
-      accent: custom
-      toggle:
-        icon: material/brightness-7
-        name: Switch to dark mode
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: custom
-      accent: custom
-      toggle:
-        icon: material/brightness-4
-        name: Switch to system preference
+  - media: "(prefers-color-scheme)"
+    toggle:
+      icon: material/weather-night
+      name: Switch to dark mode
+  - media: "(prefers-color-scheme: light)"
+    scheme: default
+    primary: custom
+    accent: custom
+    toggle:
+      icon: material/weather-night
+      name: Switch to dark mode
+  - media: "(prefers-color-scheme: dark)"
+    scheme: slate
+    primary: custom
+    accent: custom
+    toggle:
+      icon: material/weather-sunny
+      name: Switch to system preference
 
 extra_css:
-  - stylesheets/extra.css
+  - stylesheets/extrav2.css
+
+extra_javascript:
+  - javascripts/dropdown.js
 
 plugins:
   - search
@@ -86,33 +91,35 @@ markdown_extensions:
 
 nav:
   - Home: index.md
-  - About:
-      - about/index.md
-      - The network: about/network.md
-      - Members: about/members.md
-      - Funding: about/funding.md
+  - Getting Started:
+      - getting-started/index.md
+      - Introduction to Computational Nutrition: getting-started/introduction-computational-nutrition.md
+      - How to Use: getting-started/how-to-use.md
+      - Tools & Software: getting-started/tools-software
+  - Research Areas:
+      - research-areas/index.md
+      - Area 1 — Diet & Survival: research-areas/area-1-diet-survival/index.md
+      - Area 2 — Reproducible ML: research-areas/area-2-reproducible-ml/index.md
+      - Area 3 — Multi-omics Integration: research-areas/area-3-multiomics/index.md
+  - Foundations:
+      - foundations/index.md
+      - Reproducible Research: foundations/reproducibility.md
+      - FAIR Data Management: foundations/fair-data-management.md
+      - Containerisation: foundations/containerisation.md
+      - Data Governance & Ethics: foundations/data-governance-ethics.md
+      - Glossary: foundations/glossary.md
+  - Resources:
+      - resources/index.md
+      - Datasets: resources/datasets.md
+      - Dietary Instruments: resources/dietary-instruments.md
   - Meetings:
       - meetings/index.md
       - 2027 — Atlanta: meetings/2027-atlanta.md
       - 2028 — Nuthetal: meetings/2028-nuthetal.md
       - 2029 — Kiel: meetings/2029-kiel.md
-  - Getting Started:
-      - getting-started/index.md
-      - Quickstart: getting-started/quickstart.md
-      - Environments: getting-started/environments.md
-      - How to contribute: getting-started/how-to-contribute.md
-  - Foundations:
-      - foundations/index.md
-      - FAIR data management: foundations/fair-data-management.md
-      - Reproducibility: foundations/reproducibility.md
-      - Containerisation: foundations/containerisation.md
-      - Data governance & ethics: foundations/data-governance-ethics.md
-      - Glossary: foundations/glossary.md
-  - Research Areas:
-      - research-areas/index.md
-      - Area 1 — Diet & Survival:
-          - research-areas/area-1-diet-survival/index.md
-      - Area 2 — Reproducible ML:
-          - research-areas/area-2-reproducible-ml/index.md
-      - Area 3 — Multi-omics Integration:
-          - research-areas/area-3-multiomics/index.md
+  - About:
+      - about/index.md
+      - The Network: about/network.md
+      - Members: about/members.md
+      - Funding: about/funding.md
+

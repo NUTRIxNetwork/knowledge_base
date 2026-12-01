@@ -1,0 +1,754 @@
+/* NUTRIx — logo-inspired palette and typography
+   Inter (body) and IBM Plex Mono (code) are loaded by MkDocs Material.
+   Manrope is loaded from Google Fonts for headings and top tabs.
+*/
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --nx-navy: #223449;
+  --nx-sage: #7c9991;
+  --nx-slate: #74899d;
+  --nx-grey-900: #223449;
+  --nx-grey-700: #52616a;
+  --nx-grey-500: #71818a;
+  --nx-grey-300: #c7d3d0;
+  --nx-grey-200: #dfe7e3;
+  --nx-grey-100: #f3f5f7;
+}
+
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #ffffff;
+  --md-default-bg-color--light: rgba(255, 255, 255, 0.60);
+  --md-default-bg-color--lighter: rgba(255, 255, 255, 0.30);
+  --md-default-bg-color--lightest: rgba(255, 255, 255, 0.08);
+  --md-default-fg-color: #293441;
+  --md-default-fg-color--light: #53606d;
+  --md-default-fg-color--lighter: #73808c;
+  --md-code-bg-color: #f1f3f6;
+  --md-primary-fg-color: #ffffff;
+  --md-primary-fg-color--light: #fafbfc;
+  --md-primary-fg-color--dark: #f4f5f7;
+  --md-primary-bg-color: #223449;
+  --md-primary-bg-color--light: rgba(34, 52, 73, .7);
+  --md-accent-fg-color: #557c72;
+  --md-accent-fg-color--transparent: rgba(85, 124, 114, .09);
+  --md-typeset-a-color: #315f72;
+  --md-footer-bg-color: #f3f5f7;
+  --md-footer-bg-color--dark: #e9edf0;
+  --md-footer-fg-color: #223449;
+  --md-footer-fg-color--light: #53606d;
+  --md-footer-fg-color--lighter: #73808c;
+  --nx-action: #223449;
+  --nx-action-text: #ffffff;
+  --nx-outline: #315f72;
+  --nx-surface: #ffffff;
+  --nx-hero-bg: linear-gradient(180deg, #ffffff 0%, #f5f7f9 100%);
+  --nx-hero-border: #e5e9ed;
+  --nx-hero-text: #223449;
+  --nx-hero-muted: #53606d;
+  --nx-card-hover: #9ab2ac;
+  --nx-cta-bg: #f3f6f7;
+  --nx-photo-ring: #d8e1e4;
+  --nx-line: #e5e9ed;
+  --nx-tabs-bg: #ffffff;
+  --nx-tabs-text: #293441;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-hue: 210;
+  --md-default-bg-color: #151e28;
+  --md-default-bg-color--light: rgba(21, 30, 40, .60);
+  --md-default-bg-color--lighter: rgba(21, 30, 40, .30);
+  --md-default-bg-color--lightest: rgba(21, 30, 40, .08);
+  --md-default-fg-color: #ced9df;
+  --md-default-fg-color--light: #b7c6cf;
+  --md-default-fg-color--lighter: #a4b6c4;
+  --md-code-bg-color: #263542;
+  --md-primary-fg-color: #202d39;
+  --md-primary-fg-color--light: #2b3b47;
+  --md-primary-fg-color--dark: #151e28;
+  --md-primary-bg-color: #edf3f5;
+  --md-primary-bg-color--light: rgba(237, 243, 245, .7);
+  --md-accent-fg-color: #a8c7ba;
+  --md-accent-fg-color--transparent: rgba(168, 199, 186, .14);
+  --md-typeset-a-color: #a8c7ba;
+  --md-footer-bg-color: #202d39;
+  --md-footer-bg-color--dark: #151e28;
+  --md-footer-fg-color: #edf3f5;
+  --md-footer-fg-color--light: #b7c6cf;
+  --md-footer-fg-color--lighter: #a4b6c4;
+  --nx-action: #a8c7ba;
+  --nx-action-text: #15232c;
+  --nx-outline: #a8c7ba;
+  --nx-surface: #202d39;
+  --nx-hero-bg: linear-gradient(180deg, #263542 0%, #202d39 100%);
+  --nx-hero-border: #344551;
+  --nx-hero-text: #edf3f5;
+  --nx-hero-muted: #b7c6cf;
+  --nx-card-hover: #a8c7ba;
+  --nx-cta-bg: #2b3b47;
+  --nx-photo-ring: #526c70;
+  --nx-line: #344551;
+  --nx-tabs-bg: #2b3b47;
+  --nx-tabs-text: #edf3f5;
+}
+
+/* Typography: Material loads Inter and IBM Plex Mono from mkdocs.yml */
+.md-typeset h1, .md-typeset h2, .md-typeset h3,
+.md-typeset h4, .md-typeset h5, .md-typeset h6,
+.md-header__title, .md-tabs__link {
+  font-family: "Manrope", sans-serif;
+}
+.md-typeset h1, .md-typeset h2, .md-typeset h3,
+.md-typeset h4, .md-typeset h5, .md-typeset h6 {
+  color: var(--nx-hero-text);
+}
+
+
+/* ==========================================
+   Top navigation
+   ========================================== */
+
+/* Thin separator below the logo/header */
+.md-header {
+  box-shadow: none !important;
+  border-bottom: 1px solid var(--nx-line);
+}
+
+.md-header[data-md-state="shadow"] {
+  box-shadow: none !important;
+}
+
+/* Navigation background and spacing */
+.md-tabs {
+  background: #ffffff;
+  color: var(--nx-tabs-text);
+  box-shadow: none;
+  border: none;
+  padding: 0.25rem 0 0.35rem;
+  margin: 0 0 0.5rem;
+}
+
+[data-md-color-scheme="slate"] .md-tabs {
+  background: var(--md-primary-fg-color);
+}
+
+/* Remove the outer navigation frame */
+.md-tabs__inner,
+.md-tabs .md-grid {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Compact navigation items */
+.md-tabs__list {
+  align-items: center;
+}
+
+.md-tabs__item {
+  height: auto;
+  padding: 0.15rem 0;
+}
+
+/* Top navigation */
+.md-tabs__link {
+  font-family: "Manrope", sans-serif;
+  font-size: 0.68rem;
+  color: var(--nx-tabs-text);
+  opacity: 0.8;
+  margin: 0;
+  padding: 0.38rem 0.7rem;
+  border: 1px solid transparent;
+  border-radius: 2rem;
+  background: transparent;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    opacity 0.2s ease;
+}
+
+/* Hover: subtle rounded background */
+.md-tabs__link:hover,
+.md-tabs__link:focus-visible {
+  background: #e7edf1;
+  color: var(--nx-navy);
+  opacity: 1;
+}
+
+/* Active navigation item */
+.md-tabs__item--active > .md-tabs__link {
+  color: var(--nx-navy);
+  font-weight: 500;
+  opacity: 1;
+  background: transparent;
+  border: 1px solid #c7d3d0;
+  border-radius: 2rem;
+  box-shadow: none;
+}
+
+/* Hover on active navigation item */
+.md-tabs__item--active > .md-tabs__link:hover,
+.md-tabs__item--active > .md-tabs__link:focus-visible {
+  background: #e7edf1;
+}
+
+/* Dark mode */
+
+/* Normal navigation links */
+[data-md-color-scheme="slate"] .md-tabs__link {
+  color: #b7c6cf;
+  font-weight: 500;
+  box-shadow: none;
+}
+
+/* Hover effect */
+[data-md-color-scheme="slate"] .md-tabs__link:hover,
+[data-md-color-scheme="slate"] .md-tabs__link:focus-visible {
+  background: #344551;
+  color: #edf3f5;
+}
+
+/* Active navigation item */
+[data-md-color-scheme="slate"] .md-tabs__item--active > .md-tabs__link {
+  color: #edf3f5;
+  font-weight: 500;
+  background: transparent;
+  border-color: #526c70;
+}
+
+/* Hover on active navigation item – dark mode */
+[data-md-color-scheme="slate"] .md-tabs__item--active > .md-tabs__link:hover,
+[data-md-color-scheme="slate"] .md-tabs__item--active > .md-tabs__link:focus-visible {
+  background: #344551;
+}
+
+/* Sidebar navigation */
+
+/* Active link */
+.md-nav__link--active {
+  color: #223449 !important;
+}
+
+/* Hover */
+.md-nav__link:hover,
+.md-nav__link:focus-visible {
+  color: #42647D !important;
+}
+
+/* Dark mode */
+[data-md-color-scheme="slate"] .md-nav__link--active {
+  color: #edf3f5 !important;
+}
+
+[data-md-color-scheme="slate"] .md-nav__link:hover,
+[data-md-color-scheme="slate"] .md-nav__link:focus-visible {
+  color: #a8c7ba !important;
+}
+
+/* ============================================================
+   Masthead — wordmark logo on every page and screen size
+   ============================================================ */
+
+.md-header {
+  border-bottom: 1px solid var(--nx-line);
+  box-shadow: none !important;
+}
+
+/* Material adds a shadow when the sticky header is scrolled. */
+.md-header[data-md-state="shadow"] {
+  box-shadow: none !important;
+}
+
+/* Material hides the logo on narrow screens; keep it everywhere */
+.md-header__button.md-logo {
+  display: block;
+  margin: 0;
+  padding: 0.35rem 0.4rem;
+}
+
+.md-header__button.md-logo img {
+  height: 1.7rem;
+  width: auto;
+}
+
+/* the wordmark already says "NUTRIx"; keep the site name for screen readers */
+.md-header__topic:first-child .md-ellipsis {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+/* mobile drawer title uses the same logo */
+.md-nav__title .md-nav__button.md-logo img {
+  height: 2rem;
+  width: auto;
+}
+
+/* dark mode: swap in the light-ink wordmark */
+[data-md-color-scheme="slate"] .md-header__button.md-logo,
+[data-md-color-scheme="slate"] .md-nav__button.md-logo {
+  background: url("../assets/nutrix-wordmark-dark.png") left center / contain no-repeat;
+}
+
+[data-md-color-scheme="slate"] .md-header__button.md-logo img,
+[data-md-color-scheme="slate"] .md-nav__button.md-logo img {
+  visibility: hidden;
+}
+
+
+/* ============================================================
+   Buttons — consistent across all NUTRIx pages
+   ============================================================ */
+
+.md-typeset .md-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+
+  padding: 0.48rem 0.85rem;
+  margin: 0.2rem 0.5rem 0.2rem 0;
+
+  font-size: 0.72rem;
+  font-weight: 400;
+  line-height: 1.35;
+  text-align: left;
+
+  color: var(--nx-outline);
+  border: 1px solid var(--nx-outline);
+  border-radius: 1rem;
+
+  background: transparent;
+  transition: background-color 0.2s ease,
+              border-color 0.2s ease,
+              color 0.2s ease;
+}
+
+/* Primary button */
+.md-typeset .md-button--primary {
+  background-color: var(--nx-action);
+  border-color: var(--nx-action);
+  color: var(--nx-action-text);
+}
+
+/* Hover — light mode */
+.md-typeset .md-button:hover,
+.md-typeset .md-button:focus-visible {
+  background-color: #e7edf1;
+  border-color: var(--nx-outline);
+  color: #223449;
+}
+
+/* Hover — dark mode */
+[data-md-color-scheme="slate"] .md-typeset .md-button:hover,
+[data-md-color-scheme="slate"] .md-typeset .md-button:focus-visible {
+  background-color: #344551;
+  border-color: var(--nx-outline);
+  color: #edf3f5;
+}
+
+/* Small arrow after button text */
+.md-typeset .md-button::after {
+  content: "\2192";
+  display: inline-block;
+  font-size: 0.95rem;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+
+.md-typeset .md-button:hover::after,
+.md-typeset .md-button:focus-visible::after {
+  transform: translateX(3px);
+}
+
+
+/* ============================================================
+   Home page hero
+   ============================================================ */
+
+.nx-hero {
+  text-align: left;
+  padding: 2rem 0 2.4rem;
+  margin: 0 0 2.6rem;
+  color: var(--nx-hero-text);
+}
+
+.nx-hero img {
+  width: min(440px, 80%);
+  height: auto;
+  margin: 0 0 1.4rem;
+}
+
+.md-typeset .nx-hero h1 {
+  color: var(--nx-hero-text);
+  font-weight: 700;
+  font-size: clamp(1.65rem, 1.15rem + 1.5vw, 2.25rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  max-width: 28ch;
+  margin: 0.4rem 0 0.8rem;
+  text-align: left;
+}
+
+.md-typeset .nx-hero h1 span {
+  color: #608c91;
+}
+
+.md-typeset .nx-hero p {
+  max-width: 44rem;
+  margin: 0 0 1.4rem;
+  font-size: 1.02rem;
+  color: var(--nx-hero-muted);
+  text-align: left;
+}
+
+.nx-hero .nx-tagline {
+  display: inline-block;
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.8rem;
+  border: 1px solid var(--nx-grey-300);
+  border-radius: 2rem;
+  color: var(--nx-hero-muted);
+  margin-bottom: 1rem;
+}
+
+[data-md-color-scheme="slate"] .nx-hero .nx-tagline {
+  border-color: var(--nx-line);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .nx-hero h1 span {
+  color: #a8c7ba;
+}
+
+
+/* ============================================================
+   Cards / grid
+   ============================================================ */
+
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid > .card {
+  border-radius: 0.6rem;
+  border-color: var(--nx-line);
+  background: var(--nx-surface);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.md-typeset .grid.cards > ul > li:hover {
+  border-color: var(--nx-card-hover);
+  box-shadow: 0 0.3rem 0.9rem rgba(34, 52, 73, 0.10);
+}
+
+.md-typeset .grid.cards > ul > li > hr {
+  border-bottom-color: var(--nx-grey-300);
+}
+
+/* Section lead-ins */
+.nx-section-lead {
+  font-size: 1.05rem;
+  color: var(--md-default-fg-color--light);
+}
+
+/* ============================================================
+   Meetings — Registration CTA
+   ============================================================ */
+
+.nx-cta {
+  background: var(--nx-cta-bg);
+  border: 1px solid var(--nx-line);
+  border-radius: 0.65rem;
+
+  padding: 1.3rem 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.md-typeset .nx-cta p {
+  margin: 0.5rem 0;
+}
+
+.md-typeset .nx-cta p:first-child {
+  margin-top: 0;
+}
+
+.md-typeset .nx-cta .md-button {
+  margin-top: 0.6rem;
+  margin-bottom: 0;
+}
+
+
+/* ============================================================
+   Member directory
+   ============================================================ */
+
+.nx-members {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 1.1rem;
+  margin: 1.4rem 0;
+}
+
+.md-typeset .nx-member {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 1.4rem 1rem 1.1rem;
+  border: 1px solid var(--nx-line);
+  border-radius: 0.6rem;
+  background: var(--nx-surface);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.md-typeset .nx-member:hover {
+  border-color: var(--nx-card-hover);
+  box-shadow: 0 0.3rem 0.9rem rgba(34, 52, 73, 0.10);
+}
+
+.md-typeset .nx-member img {
+  width: 6.5rem;
+  height: 6.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--md-default-fg-color--lightest);
+  border: 3px solid var(--nx-photo-ring);
+  margin-bottom: 0.8rem;
+}
+
+.nx-member__name {
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--md-default-fg-color);
+}
+
+.nx-member__affil {
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--md-default-fg-color--light);
+  margin-top: 0.3rem;
+}
+
+.nx-member__interests {
+  font-size: 0.75rem;
+  line-height: 1.45;
+  color: var(--md-default-fg-color--light);
+  margin-top: 0.55rem;
+}
+
+.nx-member__links {
+  margin-top: 0.7rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.9rem;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.72rem;
+}
+
+.md-typeset .nx-member__links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .nx-member__links a:hover {
+  color: var(--md-accent-fg-color);
+}
+
+.md-typeset .nx-member__links img {
+  width: 0.95rem;
+  height: 0.95rem;
+  border: 0;
+  border-radius: 0;
+  margin: 0;
+  background: none;
+}
+
+.nx-member__links .nx-tba {
+  color: var(--md-default-fg-color--lighter);
+}
+
+/* name links to the institutional profile */
+.md-typeset .nx-member__name a {
+  color: inherit;
+}
+
+.md-typeset .nx-member__name a:hover {
+  color: var(--md-accent-fg-color);
+}
+
+
+/* ==========================================
+   Header search
+   ========================================== */
+
+@media screen and (min-width: 60em) {
+  .md-search {
+    padding: 0;
+  }
+
+.md-search__form {
+  width: 9.5rem;
+  height: 1.85rem;
+  border-radius: 2.0rem;
+  background: #edf1f4;
+  box-shadow: none;
+}
+
+  .md-search__input {
+    font-size: 0.75rem;
+    color: var(--nx-navy);
+  }
+
+  .md-search__icon {
+    color: var(--nx-navy);
+  }
+
+  .md-search__form:hover {
+    background: #e5ebef;
+  }
+
+  [data-md-color-scheme="slate"] .md-search__form {
+    background: #344551;
+  }
+
+  [data-md-color-scheme="slate"] .md-search__input,
+  [data-md-color-scheme="slate"] .md-search__icon {
+    color: #edf3f5;
+  }
+}
+
+/* ==========================================
+   Compact GitHub icon
+   ========================================== */
+
+/* Remove the reserved repository width */
+.md-header__source {
+  width: auto !important;
+  max-width: none !important;
+  margin-left: 0.5rem;
+}
+
+/* Make the GitHub link a small square button */
+.md-source {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4rem !important;
+  height: 2.4rem;
+  min-width: 0 !important;
+  padding: 0 !important;
+  margin: 0;
+  border-radius: 0.35rem;
+  background: transparent;
+  transition: opacity 0.2s ease;
+}
+
+/* Hide repository information */
+.md-source__repository,
+.md-source__facts {
+  display: none !important;
+}
+
+/* Center the icon */
+.md-source__icon {
+  position: static !important;
+  width: 1.3rem;
+  height: 1.3rem;
+  margin: 0 !important;
+}
+
+/* Replace the Git icon with GitHub Octocat */
+.md-source__icon svg {
+  display: none;
+}
+
+.md-source__icon::after {
+  content: "";
+  display: block;
+  width: 1.3rem;
+  height: 1.3rem;
+  background-color: currentColor;
+  -webkit-mask: url("https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/github.svg") center / contain no-repeat;
+  mask: url("https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/github.svg") center / contain no-repeat;
+}
+
+/* Hover – icon fades without background */
+.md-source:hover,
+.md-source:focus-visible {
+  background: transparent !important;
+  opacity: 0.65;
+}
+
+/* Dark mode – same hover effect */
+[data-md-color-scheme="slate"] .md-source:hover,
+[data-md-color-scheme="slate"] .md-source:focus-visible {
+  background: transparent !important;
+  opacity: 0.65;
+}
+
+
+/* ==========================================
+   Header element order
+   Search → Theme toggle → GitHub
+   ========================================== */
+
+/* Search first */
+.md-header__inner > .md-search {
+  order: 1;
+}
+
+/* Light / dark mode toggle second */
+.md-header__inner > form[data-md-component="palette"] {
+  order: 2;
+}
+
+/* GitHub icon last */
+.md-header__inner > .md-header__source {
+  order: 3;
+}
+
+/* Spacing between buttons */
+.md-header__inner > .md-search,
+.md-header__inner > form[data-md-component="palette"],
+.md-header__inner > .md-header__source {
+  margin-left: 0.1rem;
+}
+
+/* ==========================================
+   Homepage – Section headings
+   ========================================== */
+
+.nx-section-heading {
+  margin: 3rem 0 1.2rem;
+}
+
+.nx-section-label {
+  display: block;
+  color: #448f88;
+  font-family: "Manrope", sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 0.45rem;
+}
+
+.md-typeset .nx-section-heading h2 {
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(1.1rem, 1rem + 0.4vw, 1.35rem);
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  color: var(--nx-hero-text);
+  margin: 0;
+}
+
+[data-md-color-scheme="slate"] .nx-section-label {
+  color: #a8c7ba;
+} 

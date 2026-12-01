@@ -4,7 +4,7 @@
 Scientific Network (2027–2029) of early-career researchers working at the
 interface of nutrition and data science.
 
-- [The network](network.md) — origin, rationale, objectives, and partnerships.
+- [The Network](network.md) — origin, rationale, objectives, and partnerships.
 - [Members](members.md) — directory of network members.
 - [Meetings](../meetings/index.md) — the annual in-person meetings and how to attend.
 - [Funding](funding.md) — funding body, grant, and licensing.

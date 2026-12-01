@@ -1,3 +1,27 @@
+/* Google Fonts – Manrope für Überschriften */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+/* ==========================================
+   NUTRIx Typography
+   ========================================== */
+
+/* Headings */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4,
+.md-typeset h5,
+.md-typeset h6 {
+  font-family: "Manrope", sans-serif;
+}
+
+/* Header and upper navigation */
+.md-header__title,
+.md-tabs__link {
+  font-family: "Manrope", sans-serif;
+}
+
+
 /* ============================================================
    NUTRIx — calm purple & grey palette
    Logo purple  #7800ff   (accent only: hover, focus, thin rules)

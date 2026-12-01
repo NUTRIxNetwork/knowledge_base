@@ -9,7 +9,7 @@ doctoral candidates across nutrition, epidemiology, and data science.
 <div class="nx-members">
 
 <div class="nx-member">
-  <img src="../../assets/members/mueller.jpg" alt="Dr. Mattea Müller" loading="lazy" onerror="this.onerror=null;this.src='../../assets/members/_placeholder.svg'">
+  <img src="../../assets/members/mueller.png" alt="Dr. Mattea Müller" loading="lazy" onerror="this.onerror=null;this.src='../../assets/members/_placeholder.svg'">
   <div class="nx-member__name"><a href="https://www.plri.de/en/team/mattea-mueller" rel="noopener">Dr. Mattea Müller</a></div>
   <div class="nx-member__affil">Peter L. Reichertz Institute for Medical Informatics, Hannover Medical School (MHH)</div>
   <div class="nx-member__interests">Co-coordinator. Microbiome, metabolome, precision nutrition; liaison to the ELIXIR Food &amp; Nutrition Community.</div>
@@ -32,7 +32,7 @@ doctoral candidates across nutrition, epidemiology, and data science.
 
 <div class="nx-member">
   <img src="../../assets/members/bartsch.jpg" alt="Madeline Bartsch, MSc" loading="lazy" onerror="this.onerror=null;this.src='../../assets/members/_placeholder.svg'">
-  <div class="nx-member__name"><a href="https://www.plri.de/en/team/madeline-bartsch" rel="noopener">Madeline Bartsch, MSc</a></div>
+  <div class="nx-member__name"><a href="https://www.plri.de/en/team/madeline-bartsch" rel="noopener">Dr. Madeline Bartsch</a></div>
   <div class="nx-member__affil">Peter L. Reichertz Institute for Medical Informatics, Hannover Medical School (MHH)</div>
   <div class="nx-member__interests">Diet–microbiota interactions, metabolic health, precision nutrition. Member of the NuGO Early Career Network.</div>
   <div class="nx-member__links"><a href="https://orcid.org/0009-0002-7505-9763" rel="noopener"><img src="../../assets/orcid.svg" alt="">0009-0002-7505-9763</a></div>
@@ -103,7 +103,7 @@ doctoral candidates across nutrition, epidemiology, and data science.
 </div>
 
 <div class="nx-member">
-  <img src="../../assets/members/simon.jpg" alt="Jun.-Prof. Dr. Marie-Christine Simon" loading="lazy" onerror="this.onerror=null;this.src='../../assets/members/_placeholder.svg'">
+  <img src="../../assets/members/simon.png" alt="Jun.-Prof. Dr. Marie-Christine Simon" loading="lazy" onerror="this.onerror=null;this.src='../../assets/members/_placeholder.svg'">
   <div class="nx-member__name"><a href="https://www.scai.fraunhofer.de/en/about-us/staff/simon.html" rel="noopener">Jun.-Prof. Dr. Marie-Christine Simon</a></div>
   <div class="nx-member__affil">Institute of Nutrition and Food Science, University of Bonn; Fraunhofer Institute for Algorithms and Scientific Computing (SCAI), Sankt Augustin</div>
   <div class="nx-member__interests">Nutrition, computational microbiome, and brain health; randomised human intervention studies on synbiotics, dietary fibre, and postprandial metabolism.</div>

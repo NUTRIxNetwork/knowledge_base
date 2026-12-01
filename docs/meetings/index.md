@@ -21,7 +21,7 @@ workshops.
 ## Registration
 
 <div class="nx-cta" markdown>
-:material-email-fast: **Registration for the 2027 meeting in Atlanta opens in 2026.**
+:material-email-fast: **Registration for the 2027 meeting in Atlanta opens end of 2026.**
 
 To be notified when registration opens, or to ask about attending, contact the
 coordinators at *[add contact address]*.
