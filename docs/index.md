@@ -17,7 +17,7 @@ research.
 
 <div class="nx-hero__actions" markdown="1">
 
-[Explore the Knowledge Base](getting-started/index.md){ .md-button .md-button--primary }
+[Explore the Knowledge Base](getting-started/how-to-use.md){ .md-button .md-button--primary }
 [Join a Meeting](meetings/index.md){ .md-button }
 [Meet the Network](about/members.md){ .md-button }
 
@@ -124,7 +124,7 @@ more accessible and promote transparent, reproducible research.
     Tutorials, worked examples, and methodological notes are all welcome.
     Start with the contribution guide.
 
-    [:octicons-arrow-right-24: How to contribute](getting-started/how-to-contribute.md)
+    [:octicons-arrow-right-24: How to contribute](contribute/how-to-contribute.md)
 
 </div>
 

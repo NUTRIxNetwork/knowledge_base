@@ -18,6 +18,6 @@ explore their applications across different research fields.
 Learn how the knowledge base is organized, where to find relevant content, and 
 how to navigate the different sections.
 
-### [Tools & Software](tools-software.md)
+### [Tools & Software](tools-software/index.md)
 Get an overview of commonly used programming languages, software, and computational 
 tools, along with guidance on setting up your working environment.

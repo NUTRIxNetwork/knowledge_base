@@ -95,7 +95,7 @@ nav:
       - getting-started/index.md
       - Introduction to Computational Nutrition: getting-started/introduction-computational-nutrition.md
       - How to Use: getting-started/how-to-use.md
-      - Tools & Software: getting-started/tools-software
+      - Tools & Software: getting-started/tools-software/index.md
   - Research Areas:
       - research-areas/index.md
       - Area 1 — Diet & Survival: research-areas/area-1-diet-survival/index.md
